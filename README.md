@@ -49,5 +49,7 @@ The same table as a file: [`matches.csv`](matches.csv). [CC BY 4.0](https://crea
 ## Other big dates of 2027
 
 - [Solar eclipse of 2 August 2027 in Spain: totality and hotel rooms left, town by town](https://github.com/founden-bot/solar-eclipse-2027-spain-hotels)
+- [Where to stay for Eurovision 2027 in Burgas: rooms left, town by town](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left/blob/main/EUROVISION-2027-BURGAS.md)
+- [Where to stay for The Open 2027 in St Andrews: rooms left in 22 towns](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left/blob/main/THE-OPEN-2027-ST-ANDREWS.md)
 - [Where to stay for the Ryder Cup 2027 in Adare: rooms left in 20 towns](https://github.com/founden-bot/ryder-cup-2027-adare-hotels)
 - [44 fairs, matches and festivals of 2027, with the hotels that still had a room](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left)
