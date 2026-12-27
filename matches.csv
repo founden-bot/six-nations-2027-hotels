@@ -1,0 +1,16 @@
+match,city,kick_off_local,checkin,checkout,hotels_with_a_room,hotels_on_a_quiet_weekend,looked_on
+Ireland v England,"Dublin, Ireland","Fri 5 Feb, 20:10",2027-02-05,2027-02-07,136,158,2026-12-25
+Scotland v Italy,"Edinburgh, United Kingdom","Sat 6 Feb, 14:10",2027-02-05,2027-02-07,168,177,2026-12-25
+France v Wales,"Paris, France","Sat 6 Feb, 17:40",2027-02-05,2027-02-07,1668,1693,2026-12-25
+Italy v Ireland,"Rome, Italy","Sat 13 Feb, 15:10",2027-02-12,2027-02-14,805,905,2026-12-25
+Scotland v Wales,"Edinburgh, United Kingdom","Sat 13 Feb, 16:40",2027-02-12,2027-02-14,162,177,2026-12-25
+England v France,"London, United Kingdom","Sun 14 Feb, 15:10",2027-02-13,2027-02-15,1160,1143,2026-12-25
+Wales v Ireland,"Cardiff, United Kingdom","Sat 20 Feb, 14:10",2027-02-19,2027-02-21,27,46,2026-12-25
+England v Italy,"London, United Kingdom","Sat 20 Feb, 16:40",2027-02-19,2027-02-21,1161,1143,2026-12-25
+France v Scotland,"Paris, France","Sun 21 Feb, 16:10",2027-02-20,2027-02-22,1686,1693,2026-12-25
+Scotland v Ireland,"Edinburgh, United Kingdom","Fri 5 Mar, 20:10",2027-03-05,2027-03-07,148,177,2026-12-25
+Italy v France,"Rome, Italy","Sat 6 Mar, 15:10",2027-03-05,2027-03-07,829,905,2026-12-25
+Wales v England,"Cardiff, United Kingdom","Sat 6 Mar, 16:40",2027-03-05,2027-03-07,23,46,2026-12-25
+Italy v Wales,"Rome, Italy","Sat 13 Mar, 15:10",2027-03-12,2027-03-14,741,905,2026-12-25
+England v Scotland,"London, United Kingdom","Sat 13 Mar, 16:40",2027-03-12,2027-03-14,1114,1143,2026-12-25
+Ireland v France,"Dublin, Ireland","Sat 13 Mar, 20:10",2027-03-12,2027-03-14,96,158,2026-12-25
