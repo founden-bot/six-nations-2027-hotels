@@ -8,6 +8,8 @@ The hotels that had a room, by name, with links to their dates: **https://boutiq
 
 [Français](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027)
 
+This page in French, with France's five matches first: [README.fr.md](README.fr.md)
+
 ![Six Nations 2027: hotels left in Cardiff](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/six-nations-2027-hotels-left.png)
 
 | Match | Where and when | Nights looked up | Hotels with a room | On a quiet weekend |
