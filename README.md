@@ -8,7 +8,7 @@ Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Euro
 
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend**
 
-**Prices** are not written here, because they change by the hour. For the matches in Dublin, Edinburgh, Rome, London and Paris the link under each match opens a map of small hotels that still have a room on those nights, with Booking.com's price for each.
+**Prices** are not written here, because they change by the hour. The link under each match opens a map of hotels that still have a room on those nights, with today's price for each.
 
 [Français](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027)
 
@@ -76,6 +76,8 @@ Today's rooms and prices for these nights: https://boutiqo.co/events/six-nations
 
 On 25 December 2026, 27 hotels in Cardiff had a room for two for 19 to 21 February. The ones guests rate best: Hotel Indigo; Beachcliff Hotel and Apartments; voco St. David's Cardiff; Staybridge Suites; Lincoln House Private Hotel; The Beverley by Innkeeper's Collection; Leonardo Hotel Cardiff; Park Plaza Cardiff. [Open them on these nights](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend#wales-v-ireland).
 
+Today's rooms and prices for these nights: https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend#prices-wales-v-ireland
+
 ### England v Italy in London, Sat 20 Feb, 16:40
 
 On 25 December 2026, 1,161 hotels in London had a room for two for 19 to 21 February. The ones guests rate best: Henry's Townhouse Marylebone (free cancellation); The Connaught; Hotel 41; Haymarket Hotel (free cancellation); Milestone Hotel Kensington; The Soho Hotel (free cancellation); Batty Langley's; The Dorchester (free cancellation). [Open them on these nights](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend#england-v-italy).
@@ -103,6 +105,8 @@ Today's rooms and prices for these nights: https://boutiqo.co/events/six-nations
 ### Wales v England in Cardiff, Sat 6 Mar, 16:40
 
 On 25 December 2026, 23 hotels in Cardiff had a room for two for 5 to 7 March. The ones guests rate best: Beachcliff Hotel and Apartments; Staybridge Suites; Lincoln House Private Hotel (free cancellation); The Beverley by Innkeeper's Collection; Leonardo Hotel Cardiff; Park Plaza Cardiff; Clayton Hotel Cardiff; Future Inn Cardiff Bay. [Open them on these nights](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend#wales-v-england).
+
+Today's rooms and prices for these nights: https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend#prices-wales-v-england
 
 ### Italy v Wales in Rome, Sat 13 Mar, 15:10
 
