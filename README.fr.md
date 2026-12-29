@@ -161,6 +161,8 @@ Le 25 décembre 2026, 27 hôtels à Cardiff avaient une chambre du 19 au 21 fév
 - Leonardo Hotel Cardiff
 - Park Plaza Cardiff
 
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#prices-wales-v-ireland
+
 ### Angleterre - Italie, Londres, sam. 20 fév., 16 h 40
 
 Le 25 décembre 2026, 1 161 hôtels à Londres avaient une chambre du 19 au 21 février. Parmi les mieux notés : [voir ces dates](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#england-v-italy)
@@ -202,6 +204,8 @@ Le 25 décembre 2026, 23 hôtels à Cardiff avaient une chambre du 5 au 7 mars. 
 - Park Plaza Cardiff
 - Clayton Hotel Cardiff
 - Future Inn Cardiff Bay
+
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#prices-wales-v-england
 
 ### Italie - Pays de Galles, Rome, sam. 13 mars, 15 h 10
 
