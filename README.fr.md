@@ -25,6 +25,8 @@ Le 25 décembre 2026, 1 668 hôtels à Paris avaient une chambre du 5 au 7 fé
 - Four Seasons Hotel George V Paris (annulation gratuite)
 - Hôtel Mansart (annulation gratuite)
 
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-paris-2027?checkin=2027-02-05&checkout=2027-02-07&adults=2#prices
+
 ### Angleterre - France, Londres, dim. 14 fév., 15 h 10
 
 Le 25 décembre 2026, 1 160 hôtels à Londres avaient une chambre du 13 au 15 février. Parmi les mieux notés : [voir ces dates](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#england-v-france)
@@ -37,6 +39,8 @@ Le 25 décembre 2026, 1 160 hôtels à Londres avaient une chambre du 13 au 15
 - Batty Langley's
 - The Dorchester (annulation gratuite)
 - Pan Pacific London
+
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-londres-2027?checkin=2027-02-13&checkout=2027-02-15&adults=2#prices
 
 ### France - Écosse, Paris, dim. 21 fév., 16 h 10
 
@@ -51,6 +55,8 @@ Le 25 décembre 2026, 1 686 hôtels à Paris avaient une chambre du 20 au 22 f
 - Villa SoPi
 - Hôtel Mansart (annulation gratuite)
 
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-paris-2027?checkin=2027-02-20&checkout=2027-02-22&adults=2#prices
+
 ### Italie - France, Rome, sam. 6 mars, 15 h 10
 
 Le 25 décembre 2026, 829 hôtels à Rome avaient une chambre du 5 au 7 mars. Parmi les mieux notés : [voir ces dates](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#italy-v-france)
@@ -64,6 +70,8 @@ Le 25 décembre 2026, 829 hôtels à Rome avaient une chambre du 5 au 7 mars. Pa
 - Umiltà 36
 - Hotel Santa Maria
 
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-rome-2027?checkin=2027-03-05&checkout=2027-03-07&adults=2#prices
+
 ### Irlande - France, Dublin, sam. 13 mars, 20 h 10
 
 Le 25 décembre 2026, 96 hôtels à Dublin avaient une chambre du 12 au 14 mars. Parmi les mieux notés : [voir ces dates](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#ireland-v-france)
@@ -76,6 +84,8 @@ Le 25 décembre 2026, 96 hôtels à Dublin avaient une chambre du 12 au 14 mars.
 - NYX Hotel Dublin Christchurch
 - Hyatt Centric The Liberties Dublin (annulation gratuite)
 - Stauntons on the Green Hotel
+
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-dublin-2027?checkin=2027-03-12&checkout=2027-03-14&adults=2#prices
 
 ## Les dix autres matchs
 
@@ -92,6 +102,8 @@ Le 25 décembre 2026, 136 hôtels à Dublin avaient une chambre du 5 au 7 févri
 - The Fitzwilliam Hotel (annulation gratuite)
 - Hotel 7 (annulation gratuite)
 
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-dublin-2027?checkin=2027-02-05&checkout=2027-02-07&adults=2#prices
+
 ### Écosse - Italie, Édimbourg, sam. 6 fév., 14 h 10
 
 Le 25 décembre 2026, 168 hôtels à Édimbourg avaient une chambre du 5 au 7 février. Parmi les mieux notés : [voir ces dates](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#scotland-v-italy)
@@ -104,6 +116,8 @@ Le 25 décembre 2026, 168 hôtels à Édimbourg avaient une chambre du 5 au 7 f�
 - Hapimag Resort Edinburgh
 - The Rutland Hotel & Apartments
 - 100 Princes Street
+
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/events/six-nations-edinburgh-2027?checkin=2027-02-05&checkout=2027-02-07&adults=2#prices
 
 ### Italie - Irlande, Rome, sam. 13 fév., 15 h 10
 
@@ -118,6 +132,8 @@ Le 25 décembre 2026, 805 hôtels à Rome avaient une chambre du 12 au 14 févri
 - BH Hotel
 - Umiltà 36
 
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-rome-2027?checkin=2027-02-12&checkout=2027-02-14&adults=2#prices
+
 ### Écosse - Pays de Galles, Édimbourg, sam. 13 fév., 16 h 40
 
 Le 25 décembre 2026, 162 hôtels à Édimbourg avaient une chambre du 12 au 14 février. Parmi les mieux notés : [voir ces dates](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#scotland-v-wales)
@@ -129,6 +145,8 @@ Le 25 décembre 2026, 162 hôtels à Édimbourg avaient une chambre du 12 au 14 
 - Hapimag Resort Edinburgh
 - The Rutland Hotel & Apartments
 - 100 Princes Street
+
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/events/six-nations-edinburgh-2027?checkin=2027-02-12&checkout=2027-02-14&adults=2#prices
 
 ### Pays de Galles - Irlande, Cardiff, sam. 20 fév., 14 h 10
 
@@ -156,6 +174,8 @@ Le 25 décembre 2026, 1 161 hôtels à Londres avaient une chambre du 19 au 21
 - Batty Langley's
 - The Dorchester (annulation gratuite)
 
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-londres-2027?checkin=2027-02-19&checkout=2027-02-21&adults=2#prices
+
 ### Écosse - Irlande, Édimbourg, ven. 5 mars, 20 h 10
 
 Le 25 décembre 2026, 148 hôtels à Édimbourg avaient une chambre du 5 au 7 mars. Parmi les mieux notés : [voir ces dates](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#scotland-v-ireland)
@@ -167,6 +187,8 @@ Le 25 décembre 2026, 148 hôtels à Édimbourg avaient une chambre du 5 au 7 ma
 - Ocean Mist Leith
 - The Rutland Hotel & Apartments
 - 100 Princes Street
+
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/events/six-nations-edinburgh-2027?checkin=2027-03-05&checkout=2027-03-07&adults=2#prices
 
 ### Pays de Galles - Angleterre, Cardiff, sam. 6 mars, 16 h 40
 
@@ -194,6 +216,8 @@ Le 25 décembre 2026, 741 hôtels à Rome avaient une chambre du 12 au 14 mars. 
 - BH Hotel
 - Umiltà 36
 
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-rome-2027?checkin=2027-03-12&checkout=2027-03-14&adults=2#prices
+
 ### Angleterre - Écosse, Londres, sam. 13 mars, 16 h 40
 
 Le 25 décembre 2026, 1 114 hôtels à Londres avaient une chambre du 12 au 14 mars. Parmi les mieux notés : [voir ces dates](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027#england-v-scotland)
@@ -206,6 +230,8 @@ Le 25 décembre 2026, 1 114 hôtels à Londres avaient une chambre du 12 au 14
 - The Soho Hotel (annulation gratuite)
 - Batty Langley's
 - The Dorchester (annulation gratuite)
+
+Chambres et prix du jour pour ces nuits : https://boutiqo.co/fr/evenements/tournoi-des-six-nations-londres-2027?checkin=2027-03-12&checkout=2027-03-14&adults=2#prices
 
 ## Comment nous avons compté
 
