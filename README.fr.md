@@ -2,6 +2,8 @@
 
 **Oui, il reste des chambres pour les trois déplacements des Bleus. Le 25 décembre 2026, pour deux personnes : 1 160 hôtels à Londres pour Angleterre - France (du 13 au 15 février), 829 hôtels à Rome pour Italie - France (du 5 au 7 mars), 96 hôtels à Dublin pour Irlande - France (du 12 au 14 mars).**
 
+Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
+
 Le plus serré : Pays de Galles - Angleterre à Cardiff (23 hôtels), Pays de Galles - Irlande à Cardiff (27 hôtels), Irlande - France à Dublin (96 hôtels).
 
 Les hôtels avec un lien vers leurs dates : **https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027**
