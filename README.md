@@ -4,6 +4,8 @@ All 15 matches from Friday 5 February to Saturday 13 March 2027, and how many ho
 
 **The tightest weekends on 25 December 2026: Cardiff had 23 hotels for Wales v England and 27 hotels for Wales v Ireland, against 46 without rugby; Dublin had 96 hotels for Ireland v France, against 158 without rugby.** London, Paris and Rome had hundreds of hotels left for every match.
 
+Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe, from its own checks. How we checked is at the end.
+
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend**
 
 [Français](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027)
